@@ -33,3 +33,19 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+
+# local build artifacts
+dist/
+coverage/
+
+# logs
+npm-debug.log*
+pnpm-debug.log*
+pnpm-lock.yaml
